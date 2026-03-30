@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<title>W3.CSS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+
+<body>
+
+<div>
+  <h2 class="w3-margin-left"><b>Character Details</b></h2>
+
+  <div class="w3-row-padding">
+    
+    <div class="w3-col m4 l3 w3-margin-bottom">
+      <div class="w3-card-4 w3-white">
+        <img src="https://www.w3schools.com/w3css/img_avatar1.png" alt="Avatar" style="width:100%; background-color:#f1e9e3">
+        <div class="w3-container">
+          <h4><b>Kaedehara Kazuha</b></h4>
+          <p class="w3-text-grey">Boss of All Boss</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-col m8 l9">
+      <div class="w3-bar w3-grey w3-card">
+        <button class="w3-bar-item w3-button tablink w3-pink" onclick="openTab(event,'General')">General</button>
+        <button class="w3-bar-item w3-button tablink" onclick="openTab(event,'Gameplay')">Gameplay</button>
+        <button class="w3-bar-item w3-button tablink" onclick="openTab(event,'Constellations')">Constellations</button>
+      </div>
+      
+      <div id="General" class="w3-container w3-white w3-card w3-border city">
+        <h2>General</h2>
+        <p>Kaedehara Kazuha is a playable Anemo character in Genshin Impact.</p>
+        <p>A wandering samurai of the once-famed Kaedehara Clan with an ability to read the sounds of nature, Kazuha is a temporary crewmember of The Crux. Despite being burdened by the many happenings of his past, he still maintains an easygoing disposition.</p>
+      </div>
+
+      <div id="Gameplay" class="w3-container w3-white w3-card w3-border city" style="display:none">
+        <h2>Gameplay</h2>
+        <p>Informasi skill Kazuha muncul di sini.</p>
+      </div>
+
+      <div id="Constellations" class="w3-container w3-white w3-card w3-border city" style="display:none">
+        <h2>Constellations</h2>
+        <p>Daftar konstelasi Kazuha muncul di sini.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function openTab(evt, cityName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("city");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < x.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" w3-pink", "");
+  }
+  document.getElementById(cityName).style.display = "block";
+  evt.currentTarget.className += " w3-pink";
+}
+</script>
+
+</body>
+</html>
